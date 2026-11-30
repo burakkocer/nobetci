@@ -19,6 +19,10 @@
 - **Çetele:** Kim hangi türden kaç nöbet tuttu; ay ay ya da toplam. Excel ve PDF olarak indirilir.
 - **Yedekler ve telafiler:** Yedek nöbetçiler, nöbet devri, devralınan nöbetin bir sonraki ay telafisi.
 - **Talepler:** Personel mazeret, nöbet değişimi ve devir talebinde bulunur; yönetici onaylar.
+- **Nöbet grupları:** Birden çok ekibin (ör. Acil Servis, Yoğun Bakım) nöbeti ayrı çizelge, çetele ve kurallarla; her grubun kendi yöneticisi. Personel gruplar arasında çetelesiyle ya da çetelesiz taşınır.
+- **Kendi kurallarınız:** Her ekip haftanın günleri için mesaiyi (tam / yarım / yok) ve nöbetten sonraki günü (istirahat / mesaiye devam) seçer; nöbetlerin zorluğu buna göre hesaplanır. Tatil sırasının kıdemliden mi kıdemsizden mi başlayacağı, günde kaç nöbetçi olacağı da ayarlanır. Değişiklik kaydedilmeden önce seçilen ay üzerinde önizlenir.
+- **Bayram ve arife:** Arife yarım gün sayılır; tatil öncesi nöbet Cuma nöbeti gibi dengelenir. İdari izinle uzayan bayramda bütün günler bayram nöbetidir. Dini bayram tarihleri tek tıkla eklenir.
+- **Güvenli oturum:** Oturum belirli süre sonra ve tarayıcı kapanınca kapanır; art arda hatalı girişte hesap geçici olarak kilitlenir.
 - **Yedekleme ve güncelleme:** Sistem → Bakım sayfasından tek tıkla yedek alma, yedekten geri dönme ve güncelleme.
 
 | Çetele | Raporlar | Telefonda |
