@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Nöbetçi</h1>
-<p align="center"><b>Adil, şeffaf nöbet çizelgesi — kendi bilgisayarınızda, sunucunuzda tek tıkla kurulum.</b></p>
+<p align="center"><b>Adil nöbet çizelgesi — kendi bilgisayarınızda, tek tıkla kurulum.</b></p>
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Son sürümü indir (NobetciKurulum.exe)</b></a><br>
@@ -35,10 +35,26 @@
 2. Dosyaya çift tıklayın. Windows “Bilgisayarınız korundu” derse **Ek bilgi → Yine de çalıştır**'a basın.
 3. **Kur**'a basın. Bir dakika içinde Nöbetçi tarayıcınızda açılır.
 4. Açılan ekranda **yönetici hesabınızı** (ad, kullanıcı adı, parola) oluşturun.
-5. Uygulama açılınca **Sistem → Lisans** sayfasından size verilen **.lisans** dosyasını yükleyin.
+5. Uygulama açılınca **Sistem → Lisans** sayfasından size verilen **.lisans** dosyasını yükleyin. Lisansınız yoksa aşağıdaki **30 günlük deneme** dosyasını yükleyin.
 6. **Başlarken** kartındaki adımları izleyin: personeli ekleyin, kuralları gözden geçirin, ilk çizelgeyi oluşturun.
 
 > Lisans girilene kadar menülerde gezebilir, her şeye bakabilirsiniz; ekleme ve değiştirme kapalıdır. Lisans için uygulamayı size veren kişiyle görüşün.
+
+## 30 günlük deneme
+
+Nöbetçi'yi bütün özellikleriyle 30 gün ücretsiz deneyebilirsiniz:
+
+1. **[Nobetci-Deneme-30-gun.lisans](Nobetci-Deneme-30-gun.lisans)** dosyasını açın, sağ üstteki **⬇ (Download raw file)** düğmesiyle indirin.
+2. Nöbetçi'de **Sistem → Lisans → Lisans dosyasını seç** ile bu dosyayı yükleyin.
+
+- Süre, dosyayı **o bilgisayarda ilk yüklediğiniz günden** başlar. Aynı bilgisayarda deneme bir kez kullanılır; dosyayı yeniden yüklemek süreyi uzatmaz.
+- Deneme bitince uygulama **salt okunur** olur: verileriniz silinmez, çizelgelere bakabilir, indirebilir ve yedek alabilirsiniz. Kalıcı lisansı girince kaldığınız yerden devam edersiniz.
+- Deneme için Nöbetçi'nin **1.1.1 ya da sonraki** sürümü gerekir.
+
+## Belgeler
+
+- **[Kullanıcı Kılavuzu](belgeler/kullanici-kilavuzu.pdf)** — bütün ekranlar ve işlemler, ekran görüntüleriyle
+- **[Kurulum Kılavuzu (Windows)](belgeler/windows-kurulum-kilavuzu.pdf)** — kurulum, güncelleme, parola sıfırlama, kaldırma, sorun giderme
 
 ## Sık sorulanlar
 
