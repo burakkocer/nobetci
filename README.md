@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Nöbetçi</h1>
-<p align="center"><b>Adil nöbet çizelgesi — kendi bilgisayarınızda, tek tıkla kurulum.</b></p>
+<p align="center"><b>Adil, şeffaf nöbet çizelgesi — kendi bilgisayarınızda, sunucunuzda tek tıkla kurulum.</b></p>
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Son sürümü indir (NobetciKurulum.exe)</b></a><br>
