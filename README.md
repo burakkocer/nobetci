@@ -6,8 +6,13 @@
 <p align="center"><b>Adil nöbet çizelgesi — kendi bilgisayarınızda, tek tıkla kurulum.</b></p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Son sürümü indir (NobetciKurulum.exe)</b></a><br>
+  <a href="../../releases/latest"><b>⬇ Son sürümü indir (Nobetci-Kurulum.zip)</b></a><br>
   <sub>Windows 10 / 11 · 64 bit · yönetici izni gerekmez</sub>
+</p>
+
+<p align="center">
+  Zip'i açma parolası: <b><code>nobetci</code></b><br>
+  <sub>Kurulum dosyası dijital imzalı olmadığı için tarayıcı indirmeyi engellemesin diye parolalı zip içindedir. Parola gizli bir şey değildir; zip'i açıp içindeki <code>NobetciKurulum.exe</code>'yi çalıştırın.</sub>
 </p>
 
 ![Nöbet çizelgesi](ekran/02-panel.png)
@@ -31,9 +36,9 @@
 
 ## Kurulum
 
-1. [Son sürüm](../../releases/latest) sayfasından **NobetciKurulum.exe** dosyasını indirin.
-2. Dosyaya çift tıklayın. Windows “Bilgisayarınız korundu” derse **Ek bilgi → Yine de çalıştır**'a basın.
-3. **Kur**'a basın. Bir dakika içinde Nöbetçi tarayıcınızda açılır.
+1. [Son sürüm](../../releases/latest) sayfasından **Nobetci-Kurulum.zip** dosyasını indirin.
+2. Zip'e sağ tıklayıp **Tümünü ayıkla** (ya da 7-Zip / WinRAR ile aç); parola sorulunca **`nobetci`** yazın. İçinden **NobetciKurulum.exe** çıkar.
+3. **NobetciKurulum.exe**'ye çift tıklayın. Windows “Bilgisayarınız korundu” derse **Ek bilgi → Yine de çalıştır**'a basın (dosya dijital imzasız olduğu için çıkar), sonra **Kur**'a basın. Bir dakika içinde Nöbetçi tarayıcınızda açılır.
 4. Açılan ekranda **yönetici hesabınızı** (ad, kullanıcı adı, parola) oluşturun.
 5. Uygulama açılınca **Sistem → Lisans** sayfasından size verilen **.lisans** dosyasını yükleyin. Lisansınız yoksa aşağıdaki **30 günlük deneme** dosyasını yükleyin.
 6. **Başlarken** kartındaki adımları izleyin: personeli ekleyin, kuralları gözden geçirin, ilk çizelgeyi oluşturun.
